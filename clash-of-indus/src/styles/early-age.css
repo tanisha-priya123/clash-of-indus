@@ -1,0 +1,11 @@
+/* Imported after index.css. Keep environment breathing; do not hide gameplay. */
+.world.game .ea-cave-left,
+.world.game .ea-cave-right { opacity: 0.85; }
+.world.game .ea-stage { background: linear-gradient(#1a140f55, #1a140f99); }
+.crystal.pulse em { animation: flicker 0.6s ease; }
+.ability-swap { animation: rise 0.45s ease; }
+.world.menu .brand {
+  background: linear-gradient(90deg, transparent, #1b120da8 18% 82%, transparent);
+  border-block: 1px solid #c28b4b66;
+}
+.hotspot:focus-visible { outline: 2px solid var(--gold); }
