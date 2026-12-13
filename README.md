@@ -28,7 +28,7 @@ Clash of Indus is a browser-based, turn-based card battle game set in the Early 
 ### Installation
 
 ```bash
-git clone https://github.com/ishika3561agrawal-alt/clash-of-indus.git
+git clone https://github.com/tanisha-priya123/clash-of-indus.git
 cd clash-of-indus/clash-of-indus
 npm install
 ```
